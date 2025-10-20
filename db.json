@@ -1,0 +1,48 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "title": "a title",
+      "views": 100
+    },
+    {
+      "id": "2",
+      "title": "another title",
+      "views": 200
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "text": "a comment about post 1",
+      "postId": "1"
+    },
+    {
+      "id": "2",
+      "text": "another comment about post 1",
+      "postId": "1"
+    }
+  ],
+  "profile": [
+    {
+      "name": "typicode",
+      "id": "95e2"
+    },
+    {
+      "id": "d1c2",
+      "name": "amir reza"
+    },
+    {
+      "id": "2bf8",
+      "name": "amir reza"
+    },
+    {
+      "id": "2d46",
+      "name": "amir reza"
+    },
+    {
+      "id": "972a",
+      "name": "amir reza"
+    }
+  ]
+}
